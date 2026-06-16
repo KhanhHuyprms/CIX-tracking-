@@ -1,0 +1,10 @@
+venv/
+tracking/venv/
+datasets/
+*.npy
+*.pt
+*.engine
+*.dll
+*.lib
+*.pyd
+__pycache__/
